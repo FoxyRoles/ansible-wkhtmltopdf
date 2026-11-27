@@ -1,0 +1,19 @@
+---
+
+galaxy_info:
+  namespace: sunfoxcz
+  role_name: wkhtmltopdf
+  author: Tomas Jacik
+  description: Install the upstream wkhtmltopdf package for amd64.
+  company: sunfoxcz
+  license: MIT
+  min_ansible_version: '2.19'
+  platforms:
+    - name: Ubuntu
+      versions:
+        - focal
+  galaxy_tags:
+    - wkhtmltopdf
+    - pdf
+
+dependencies: []
